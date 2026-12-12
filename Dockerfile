@@ -1,6 +1,6 @@
-FROM apache/druid:38.0.0@sha256:4156a8ca87b855ff6c14f9d95529149b64fe56e25cb394d3043957efae0b9054 AS druid
+FROM docker.io/apache/druid:39.0.0@sha256:f0bcd580403bd47a4a75a5d1eec486eac949677ef463733a1386508d55155576 AS druid
 
-FROM eclipse-temurin:21.0.13_9-jre-jammy@sha256:dff6eb46527bd293a3c06bbbe9e64e8c9f91f01905b5abbdad31761c03059d2c
+FROM eclipse-temurin:25.0.5.1_2-jre-jammy@sha256:1c6798886da1ae157e6c751cedb80eacf15d883e651ffe9acdcc534c19f482de
 
 RUN apt-get update \
   && apt-get install -y --no-install-recommends perl procps \
